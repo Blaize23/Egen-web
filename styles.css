@@ -21,6 +21,9 @@ nav
     justify-content: space-around;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     font-size: large;
+}
+nav a
+{
     color: white;
 }
 main
@@ -38,6 +41,14 @@ main
 {
    width: 300px;
    border-radius: 80px;
+   margin-right: 70px;
+}
+#picture1 button
+{
+    background-color: rgb(47, 45, 45);
+    margin-right: 90px;
+    margin-left: 90px;
+    border-radius: 20px;
 }
 #picture2 img
 {
@@ -58,18 +69,56 @@ main
     width: 300px;
     border-radius: 80px;
     height: 200px;
+    margin-left: 100px;
+}
+#picture3 button
+{
+    margin-top: 50px;
+    background-color: rgb(47, 45, 45);
+    margin-right: 90px;
+    margin-left: 90px;
+    border-radius: 20px;
 }
 article
 {
     display: flex;
     flex-direction: column;
 }
-article p
+article li
 {
-    margin-top: -6px;
+    margin: 2px;
+}
+article a
+{
+    color: white;
 }
 h2
 {
     text-align: center;
+}
+footer
+{
+    background-color: antiquewhite;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 20px;
+    padding: 15px;
+    margin-right: 30px;
+    margin-left: 30px;
+}
+footer button
+{
+    background-color: rgb(47, 45, 45);
+    border-radius: 15px;
+    padding-right: 30vw;
+    padding-left: 30vw;
+    padding-bottom: 5px;
+    padding-top: 5px;  
+}
+footer a
+{
+    color: white;
 }
 
